@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohammed Idrees Abdulla | Frontend Developer</title>
-<meta name="description" content="Portfolio of Mohammed Idrees Abdulla, a BCA graduate and frontend developer from Udupi, Karnataka, India.">
+<meta name="description" content="Portfolio of Mohammed Idrees Abdulla, a BCA graduate and frontend developer from Udupi, Karnataka, India, with social media marketing skills.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231ea7dc'/%3E%3Ctext x='50' y='66' font-size='44' font-family='Arial' font-weight='700' fill='%23000' text-anchor='middle'%3EMI%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -80,6 +80,13 @@ h2{font-size:clamp(2rem,5vw,2.8rem);font-weight:300;line-height:1.2;color:#eef2f
 .card p{font-size:.8rem;line-height:1.65;color:var(--muted);flex:1}
 .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:.2rem .8rem;margin-top:1rem;font-size:.68rem;color:#6d7b93}
 
+/* case study */
+.cs .intro{font-size:.95rem;max-width:40rem;margin-bottom:.75rem}
+.cs .note{font-size:.8rem;color:var(--muted);max-width:40rem;margin-bottom:2rem}
+.cs .card{text-align:left}
+.cs .card:hover{transform:none}
+.cs ul{margin-top:.6rem;padding-left:1.1rem;font-size:.8rem;line-height:1.65;color:var(--muted)}
+
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
 .contact p{max-width:30rem;font-size:.95rem}
 .hello{margin-top:1.8rem;font-size:.8rem;font-weight:600;letter-spacing:.2em;color:#dfe6f2}
@@ -131,7 +138,7 @@ footer{text-align:center;padding:2rem 1rem;font-size:.8rem;color:var(--muted);bo
 
 <nav class="menu" id="menu" aria-label="Main">
   <button class="fab" id="closeBtn" aria-label="Close menu"><svg class="i"><use href="#x"/></svg></button>
-  <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#works">Works</a><a href="#contact">Contact</a>
+  <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#works">Works</a><a href="#case-study">Case Study</a><a href="#contact">Contact</a>
 </nav>
 
 <header class="hero" id="home">
@@ -156,6 +163,7 @@ footer{text-align:center;padding:2rem 1rem;font-size:.8rem;color:var(--muted);bo
         <h2>About Me</h2>
         <p>I’m Idrees, a recent BCA graduate in Computer Science from Milagres College, Kallianpur, and I’m looking for my first role as a frontend developer.</p>
         <p>I build responsive web apps with HTML, CSS and JavaScript, and I like making things feel instant, such as a two-player game where every move shows up on both screens in real time. I’ve also worked on the data side with PHP, MySQL and Firebase, so I understand how a page connects to what’s behind it.</p>
+        <p>I’ve also studied social media marketing, including Meta Ads, content strategy and analytics, which helps me build pages with the audience and the goal in mind.</p>
         <p>I learn fast, I welcome feedback, and I’m after a team where I can ship real features and keep growing.</p>
       </div>
       <div class="photo rv">MI<img src="profile.jpg" alt="Mohammed Idrees Abdulla" onerror="this.remove()"></div>
@@ -178,6 +186,10 @@ footer{text-align:center;padding:2rem 1rem;font-size:.8rem;color:var(--muted);bo
         <div class="sk"><b>FB</b><span>Firebase</span></div>
         <div class="sk"><b>GCP</b><span>Google Cloud</span></div>
         <div class="sk"><b>Git</b><span>Git &amp; GitHub</span></div>
+        <div class="sk"><b>Ads</b><span>Meta Ads</span></div>
+        <div class="sk"><b>SMM</b><span>Social Media</span></div>
+        <div class="sk"><b>A/B</b><span>A/B Testing</span></div>
+        <div class="sk"><b>Data</b><span>Analytics</span></div>
       </div>
     </div>
   </section>
@@ -189,6 +201,7 @@ footer{text-align:center;padding:2rem 1rem;font-size:.8rem;color:var(--muted);bo
         <button class="tab on" data-f="all">All</button>
         <button class="tab" data-f="web">Web</button>
         <button class="tab" data-f="python">Python</button>
+        <button class="tab" data-f="marketing">Marketing</button>
       </div>
       <div class="grid rv" id="grid">
         <article class="card" data-t="web">
@@ -214,6 +227,46 @@ footer{text-align:center;padding:2rem 1rem;font-size:.8rem;color:var(--muted);bo
           <p>A desktop app that recognises faces from live video, marks attendance, syncs to Google Sheets and emails each student their status.</p>
           <div class="tags"><span>Python</span><span>OpenCV</span><span>Sheets API</span><span>SMTP</span></div>
         </article>
+        <article class="card" data-t="marketing">
+          <div class="top"><svg class="i"><use href="#folder"/></svg><div>
+            <a href="#case-study" aria-label="Read the campaign case study"><svg class="i"><use href="#ext"/></svg></a></div></div>
+          <h3>Konkan Brew Campaign</h3>
+          <p>A concept Meta campaign for a fictional coffee roastery: audience, 30-day content plan, ad creative and a test plan.</p>
+          <div class="tags"><span>Meta Ads</span><span>Content Strategy</span><span>A/B Testing</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="s cs" id="case-study">
+    <div class="wrap">
+      <div class="rv">
+        <span class="eyebrow">Concept project</span>
+        <h2>Konkan Brew: Social Campaign Plan</h2>
+        <p class="intro">A 30-day Meta campaign plan for a fictional coffee roastery on the Karnataka coast, built to apply my social media marketing studies.</p>
+        <p class="note">The brand, budget and targets are illustrative. This was never run live, so there are no real results.</p>
+      </div>
+      <div class="grid rv">
+        <article class="card">
+          <h3>Goal</h3>
+          <p>Build awareness in Udupi and Mangaluru and drive first orders from the website.</p>
+          <ul><li>Target: 1,000 profile visits</li><li>Target: 100 first orders in 30 days</li></ul>
+        </article>
+        <article class="card">
+          <h3>Audience</h3>
+          <p>Two segments, so each gets its own message.</p>
+          <ul><li>Students and young professionals, 18 to 28, who work from cafés</li><li>Home-brew fans, 25 to 40, who buy beans online</li></ul>
+        </article>
+        <article class="card">
+          <h3>Content plan</h3>
+          <p>Four posts a week across three pillars.</p>
+          <ul><li>Behind the roast: short Reels</li><li>Brew guides: carousels</li><li>Customer moments: stories and reposts</li></ul>
+        </article>
+        <article class="card">
+          <h3>Ads and testing</h3>
+          <p>₹15,000 over 30 days, split across two ad sets.</p>
+          <ul><li>Test: Reel vs carousel, same audience, 7 days</li><li>Measure: click-through rate, cost per click, cost per order</li><li>Scale the winner, pause the other</li></ul>
+        </article>
       </div>
     </div>
   </section>
@@ -229,7 +282,7 @@ footer{text-align:center;padding:2rem 1rem;font-size:.8rem;color:var(--muted);bo
           <li><a href="mailto:muhammed11idris@gmail.com">muhammed11idris@gmail.com</a></li>
           <li><a href="tel:+919483530933">+91 94835 30933</a></li>
           <li><a href="https://github.com/m11idrees" target="_blank" rel="noopener">github.com/m11idrees</a></li>
-          <li><a href="https://linkedin.com/in/b-mohammed-idrees-abdulla-b6a58a377" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://linkedin.com/in/idrees-abdulla" target="_blank" rel="noopener">LinkedIn</a></li>
         </ul>
       </div>
       <form class="rv" id="form">
@@ -272,7 +325,7 @@ footer{text-align:center;padding:2rem 1rem;font-size:.8rem;color:var(--muted);bo
 
   $$(".tab").forEach(function(t){t.onclick=function(){
     $$(".tab").forEach(function(x){x.classList.toggle("on",x===t)});
-    $$(".card").forEach(function(c){c.hidden=!(t.dataset.f==="all"||c.dataset.t===t.dataset.f)});
+    $$("#grid .card").forEach(function(c){c.hidden=!(t.dataset.f==="all"||c.dataset.t===t.dataset.f)});
   }});
 
   $("#form").onsubmit=function(e){
